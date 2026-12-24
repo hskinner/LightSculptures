@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "layout": "Row",
+  "brightness": 65,
+  "groups": [
+    {
+      "name": "Evening",
+      "colors": ["#FFAA54", "#EE6781", "#9259DF", "#4976EE"],
+      "cycle": true,
+      "curve": "Smooth",
+      "transition_ms": 6000,
+      "pulse": true,
+      "wave": "Sine",
+      "pulse_ms": 9000,
+      "minimum": 65,
+      "maximum": 100,
+      "flashes": false,
+      "timing": "Staggered",
+      "delay_ms": 3000,
+      "pre_roll": true
+    }
+  ],
+  "bulbs": [{"group": 0}, {"group": 0}]
+}

@@ -1,0 +1,7 @@
+/WifiConfig.h
+/AiDotConfig.h
+/.AiDotConfig.h.*
+/build/
+/output/
+__pycache__/
+/.venv/
